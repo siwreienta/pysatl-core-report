@@ -1,0 +1,34 @@
+% Учебный черновик по PySATL Core #128.
+% Компиляция: XeLaTeX (Tectonic) со шрифтами из report/fonts/.
+\documentclass[12pt,a4paper]{article}
+\usepackage{fontspec}
+\setmainfont[Path=fonts/, Extension=.ttf, UprightFont=*, BoldFont=*-Bold, ItalicFont=*-Italic, BoldItalicFont=*-BoldItalic]{DejaVuSerif}
+\usepackage[russian,english]{babel}
+\usepackage[margin=25mm]{geometry}
+\usepackage{microtype}
+\usepackage{hyperref}
+\usepackage{xurl}
+\usepackage{array}
+\usepackage{longtable}
+\usepackage{booktabs}
+\usepackage{enumitem}
+\hypersetup{colorlinks=true,linkcolor=blue,urlcolor=blue,citecolor=blue}
+\setlength{\parindent}{1.25cm}
+\setlength{\parskip}{0.35em}
+\sloppy
+
+\newif\ifreportbibliography
+
+\begin{document}
+\IfFileExists{sections/title-abstract.tex}{\input{sections/title-abstract.tex}}{\section*{Отчёт по PySATL.Core}}
+\IfFileExists{sections/goals-tasks.tex}{\reportbibliographytrue\input{sections/goals-tasks.tex}}{}
+\IfFileExists{sections/literature-review.tex}{\reportbibliographytrue\input{sections/literature-review.tex}}{}
+\IfFileExists{sections/literature-analysis.tex}{\reportbibliographytrue\input{sections/literature-analysis.tex}}{}
+\IfFileExists{sections/first-task-progress.tex}{\input{sections/first-task-progress.tex}}{}
+
+\ifreportbibliography
+\begin{thebibliography}{99}
+\input{references.tex}\end{thebibliography}
+\fi
+
+\end{document}

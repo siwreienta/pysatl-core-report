@@ -8,3 +8,4 @@
 *.fdb_latexmk
 *.xdv
 report/main.pdf
+report/fonts/
