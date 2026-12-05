@@ -7,10 +7,10 @@
 
 ## Сборка
 
-Основной документ — `report/main.tex`. Для локальной сборки нужен TeX Live с пакетами кириллицы (включая LH/CM-Super); пример:
+Основной документ — `report/main.tex`. Для локальной сборки нужен XeLaTeX и шрифты DejaVu Serif в `report/fonts/` (`DejaVuSerif.ttf`, `DejaVuSerif-Bold.ttf`, `DejaVuSerif-Italic.ttf`, `DejaVuSerif-BoldItalic.ttf`). Шрифты не входят в репозиторий.
 
 ```sh
 cd report
-pdflatex -interaction=nonstopmode -halt-on-error main.tex
-pdflatex -interaction=nonstopmode -halt-on-error main.tex
+xelatex -interaction=nonstopmode -halt-on-error main.tex
+xelatex -interaction=nonstopmode -halt-on-error main.tex
 ```
